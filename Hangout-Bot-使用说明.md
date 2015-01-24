@@ -11,7 +11,9 @@
 
 Hangout Bot可以接收一组配装命令，并返回3组配装（配装结果可能有～ billions种)。一组命令包含一个或者多个如下指令。一组样例配装命令如下：
 
-    (:skill 50 10) (:skill 47 10) (:skill 103 15) (:skill 51 10) (:weapon-type "melee") (:defense 240)
+    (:skill 50 10) (:skill 47 10) 
+    (:skill 103 15) (:skill 51 10) 
+    (:weapon-type "melee") (:defense 240)
     (:weapon-holes 2) (:rare 6) (:amulet 1 (47 5))
 
 以上这组命令表示我们需要一套满足如下条件的装备

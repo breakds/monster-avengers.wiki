@@ -5,3 +5,8 @@
 
     (:skills)
 
+并且回车，Hangout Bot会回复一个技能列表。
+
+## 配装
+
+Hangout Bot可以接收一组配装命令，并返回3组配装（配装结果可能有～ billions种)。

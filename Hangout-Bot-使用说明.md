@@ -1,3 +1,5 @@
+Hangout Bot为怪物猎人4G配装器的一个前端。使用Tom Dryer的[hangups](https://github.com/tdryer/hangups).
+
 你可以向Hangout Bot发出两种query。
 
 ## 1. 查询技能ID

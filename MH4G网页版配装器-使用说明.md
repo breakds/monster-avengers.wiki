@@ -1,6 +1,6 @@
 # 介绍：
 
-这是怪物猎人4G配装器的一个网页版前端，是一个为配装器大部分功能添加了界面的project。主要包括：
+这是怪物猎人4G配装器的一个网页版前端，是一个为配装器大部分功能添加了界面的project。因为不是responsive所以在手机上效果要差于桌面浏览器。界面主要功能包括：
 
 * 添加技能进行搜索。
 * 支持添加护石。
@@ -10,6 +10,6 @@
 
 # 操作
 
-![界面演示图片](https://github.com/breakds/monster-avengers/blob/master/docs/screenshot/simple_web.png "界面演示图片")
+![界面演示图片](https://github.com/breakds/monster-avengers/docs/screenshot/simple_web.png "界面演示图片")
 
 基于一个速度至上的配装器算法，之前做出来以后一直自己使用。现在加了一个网页版的前端，方便广大猎人朋友

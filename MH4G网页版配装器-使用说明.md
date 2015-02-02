@@ -10,9 +10,6 @@
 
 # 操作
 
-## 切换到中文界面
-
-页面右上角语言选项。
-
+![界面演示图片](https://github.com/breakds/monster-avengers/docs/screenshot/simple_web.png "界面演示图片")
 
 基于一个速度至上的配装器算法，之前做出来以后一直自己使用。现在加了一个网页版的前端，方便广大猎人朋友

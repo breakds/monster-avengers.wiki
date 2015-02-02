@@ -10,6 +10,6 @@
 
 # 操作
 
-![界面演示图片](https://github.com/breakds/monster-avengers/master/docs/screenshot/simple_web.png "界面演示图片")
+![界面演示图片](https://github.com/breakds/monster-avengers/blob/master/docs/screenshot/simple_web.png "界面演示图片")
 
 基于一个速度至上的配装器算法，之前做出来以后一直自己使用。现在加了一个网页版的前端，方便广大猎人朋友

@@ -1,1 +1,1 @@
-怪物猎人4G 配装器
+Monster Avengers by [BreakDS](https://github.com/breakds). Artwork by Cassandra Qi.
